@@ -1,0 +1,88 @@
+.wrapper{
+    padding-left: 20px;
+   
+}
+.omelete img{
+    width: 100%;
+    height: 300px;
+    object-fit: cover;
+    display: block;
+    border-radius: 20px;
+    padding: 10px;  
+}
+h1{
+    padding-left: 10px;
+    font-size: 30px;
+    font-family: serif;
+    font-weight: bold;
+}
+p{
+    font-size: 16px;
+    padding-left: 10px;
+    line-height: 1.6;
+}
+.time{
+    background-color: hsl(330, 100%, 98%);
+    padding: 10px;
+    border-radius: 15px;
+}
+.Preparationtitle{
+    color: hsl(332, 51%, 32%);
+    font-size: 20px;
+    padding-left: 18px;
+    padding-top: 10px;
+    font-weight: bold;
+    
+}
+.time li{
+   margin-bottom: 15px;
+   font-size: 16px;
+   padding: 10px 0;
+}
+.ingredientsheading{
+    color: hsl(332, 51%, 32%);
+    font-size: 25px;
+    font-weight: bold;
+    
+}
+.ingredients{
+    padding-left: 10px;
+    border-bottom: 1px solid rgba(128,128,128,0.5);
+    
+}
+.ingredients li{
+    margin-bottom: 15px;
+    padding: 10px 0;  
+}
+.instructions{
+     border-bottom: 1px solid rgba(128,128,128,0.5);
+     padding-left: 10px;
+}
+.instructiontitle{
+    color: hsl(332, 51%, 32%);
+    font-size: 25px;
+    font-weight: bold;
+}
+.instructions li{
+    margin-bottom: 15px;
+    font-size: 16px;
+}
+.nutrition{
+    color: hsl(332, 51%, 32%);
+    font-size: 25px;
+    font-weight: bold;
+}
+.caption{
+    margin-bottom: 10px;
+    font-size: 16px;
+}
+table{
+    width: 100%;
+    max-width: 800px;
+    
+    
+}
+table td{
+    padding: 8px 12px;
+    border-bottom: 1px solid rgba(128,128,128,0.5);
+}
